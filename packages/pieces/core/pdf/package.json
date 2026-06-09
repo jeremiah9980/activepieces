@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@types/pdf-parse": "1.1.4",
-    "vitest": "3.0.8"
+    "vitest": "3.2.6"
   },
   "scripts": {
     "build": "tsc -p tsconfig.lib.json && cp package.json dist/",
